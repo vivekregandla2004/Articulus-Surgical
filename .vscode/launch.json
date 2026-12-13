@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "01 - Circle rasterization",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/bin/raster.exe",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/DevTools/mingw32/bin/gdb.exe",
+            "preLaunchTask": "Build Win32",
+            "externalConsole": false
+        },
+        {
+            "name": "02 - Best-fit circle and ellipse",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/bin/fit.exe",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/DevTools/mingw32/bin/gdb.exe",
+            "preLaunchTask": "Build Win32",
+            "externalConsole": false
+        }
+    ]
+}

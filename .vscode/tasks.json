@@ -1,0 +1,12 @@
+{
+    "version": "2.0.0",
+    "tasks": [{
+        "label": "Build Win32",
+        "type": "process",
+        "command": "cmd.exe",
+        "args": ["/d", "/c", "project.cmd", "build"],
+        "options": { "cwd": "${workspaceFolder}" },
+        "problemMatcher": "$gcc",
+        "group": { "kind": "build", "isDefault": true }
+    }]
+}
